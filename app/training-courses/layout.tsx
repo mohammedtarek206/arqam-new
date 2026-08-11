@@ -2,11 +2,11 @@ import type { Metadata } from 'next';
 import { createPageMetadata } from '@/lib/seo/metadata';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'IT Spark Trainings & Workshops',
+  title: 'Arqam Academy Trainings & Workshops',
   description:
-    'IT-SPARK professional trainings and workshops in programming, AI, cyber security, graphic design and networks — Assiut, Egypt.',
+    'Arqam Academy professional trainings and workshops in programming, AI, cyber security, graphic design and networks — Assiut, Egypt.',
   path: '/training-courses',
-  keywords: ['IT Spark Academy', 'تدريبات برمجة', 'ورش عمل', 'IT-SPARK trainings'],
+  keywords: ['Arqam Academy', 'تدريبات برمجة', 'ورش عمل', 'Arqam Academy trainings'],
 });
 
 export default function TrainingsLayout({ children }: { children: React.ReactNode }) {

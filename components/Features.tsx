@@ -5,8 +5,8 @@ import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { useLanguage } from '@/lib/LanguageContext';
 import Link from 'next/link';
-import { 
-  FiCode, FiShield, FiCpu, FiSmartphone, FiBriefcase, 
+import {
+  FiCode, FiShield, FiCpu, FiSmartphone, FiBriefcase,
   FiMonitor, FiGlobe, FiDatabase, FiLock, FiTerminal,
   FiLayout, FiLayers, FiActivity, FiServer
 } from 'react-icons/fi';
@@ -93,24 +93,24 @@ export default function Features() {
                 className="group w-full md:w-[calc(33.333%-2rem)] min-w-[300px]"
               >
                 <Link href={`/tracks/${track._id}`}>
-                  <div className="glass rounded-3xl p-8 h-full hover:scale-105 transition-all duration-500 cursor-pointer border border-border hover:border-primary/20 relative overflow-hidden">
+                  <div className="bg-[#102C4E]/50 backdrop-blur-md rounded-[20px] p-8 h-full hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/10 transition-all duration-500 cursor-pointer border border-[#295B8E]/50 hover:border-primary/50 relative overflow-hidden">
                     <div className={`absolute -right-8 -top-8 w-24 h-24 bg-gradient-to-br ${colorClass} opacity-10 blur-2xl group-hover:opacity-20 transition-opacity`} />
 
                     <div className={`w-16 h-16 bg-gradient-to-br ${colorClass} rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 shadow-lg transition-transform`}>
                       <IconComponent className="w-8 h-8 text-white" />
                     </div>
-                    <h3 className="text-2xl font-bold mb-4 text-foreground group-hover:text-primary transition-colors">
+                    <h3 className="text-2xl font-bold mb-4 text-white group-hover:text-primary transition-colors">
                       {track.title}
                     </h3>
-                    <p className="text-foreground/60 leading-relaxed font-medium line-clamp-3 mb-4">
+                    <p className="text-muted leading-relaxed font-medium line-clamp-3 mb-4">
                       {track.description}
                     </p>
-                    
-                    <div className="flex items-center gap-3 text-[10px] font-black uppercase tracking-widest text-foreground/40">
-                      <span className="px-2 py-1 bg-foreground/5 rounded-md border border-border">
+
+                    <div className="flex items-center gap-3 text-[10px] font-black uppercase tracking-widest text-muted/60">
+                      <span className="px-2 py-1 bg-surface rounded-md border border-[#295B8E]/30">
                         {track.courses?.length || 0} {lang === 'ar' ? 'كورسات' : 'Courses'}
                       </span>
-                      <span className="px-2 py-1 bg-foreground/5 rounded-md border border-border">
+                      <span className="px-2 py-1 bg-surface rounded-md border border-[#295B8E]/30">
                         {track.lessons?.length || 0} {lang === 'ar' ? 'دروس' : 'Lessons'}
                       </span>
                     </div>

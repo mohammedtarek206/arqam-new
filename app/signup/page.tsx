@@ -56,7 +56,7 @@ export default function SignUpPage() {
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
-        
+
         if (role === 'instructor') {
             if (!formData.cvUrl) {
                 setError(isRtl ? 'يرجى رفع السيرة الذاتية الخاصة بك' : 'Please upload your CV');
@@ -110,7 +110,7 @@ export default function SignUpPage() {
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                className="glass p-8 md:p-12 rounded-[2.5rem] w-full max-w-2xl border border-white/10 shadow-2xl relative"
+                className="bg-[#081629]/80 backdrop-blur-xl p-8 md:p-12 rounded-[40px] w-full max-w-2xl border border-[#295B8E]/50 shadow-2xl relative"
             >
                 {/* Progress Bar */}
                 <div className="flex justify-center gap-2 mb-12">
@@ -219,7 +219,7 @@ export default function SignUpPage() {
                                             name="phone"
                                             value={formData.phone}
                                             onChange={handleInputChange}
-                                            className="w-full bg-white/5 border border-white/10 rounded-2xl py-4 pl-12 pr-4 text-white focus:outline-none focus:border-primary/50 transition-all"
+                                            className="w-full bg-surface border border-border rounded-2xl py-4 pl-12 pr-4 text-foreground focus:outline-none focus:border-primary/50 transition-all placeholder:text-foreground/20"
                                             placeholder="01XXXXXXXXX"
                                         />
                                     </div>
@@ -266,7 +266,7 @@ export default function SignUpPage() {
                                                 name="bio"
                                                 value={formData.bio}
                                                 onChange={handleInputChange}
-                                                className="w-full bg-white/5 border border-white/10 rounded-2xl py-4 px-4 text-white focus:outline-none focus:border-accent/50 transition-all min-h-[100px]"
+                                                className="w-full bg-surface border border-border rounded-2xl py-4 px-4 text-foreground focus:outline-none focus:border-accent/50 transition-all min-h-[100px] placeholder:text-foreground/20"
                                                 placeholder="Tell us about your experience..."
                                             />
                                         </div>
@@ -276,7 +276,7 @@ export default function SignUpPage() {
                                                 name="category"
                                                 value={formData.category}
                                                 onChange={handleInputChange}
-                                                className="w-full bg-white/5 border border-white/10 rounded-2xl py-4 px-4 text-white focus:outline-none focus:border-accent/50 transition-all"
+                                                className="w-full bg-surface border border-border rounded-2xl py-4 px-4 text-foreground focus:outline-none focus:border-accent/50 transition-all placeholder:text-foreground/20"
                                                 placeholder="e.g. Cyber Security Expert"
                                             />
                                         </div>
@@ -300,7 +300,7 @@ export default function SignUpPage() {
                                                 type="password"
                                                 value={formData.password}
                                                 onChange={handleInputChange}
-                                                className="w-full bg-white/5 border border-white/10 rounded-2xl py-4 pl-12 pr-4 text-white focus:outline-none focus:border-primary/50 transition-all"
+                                                className="w-full bg-surface border border-border rounded-2xl py-4 pl-12 pr-4 text-foreground focus:outline-none focus:border-primary/50 transition-all placeholder:text-foreground/20"
                                                 placeholder="••••••••"
                                             />
                                         </div>
@@ -314,7 +314,7 @@ export default function SignUpPage() {
                                                 type="password"
                                                 value={formData.confirmPassword}
                                                 onChange={handleInputChange}
-                                                className="w-full bg-white/5 border border-white/10 rounded-2xl py-4 pl-12 pr-4 text-white focus:outline-none focus:border-primary/50 transition-all"
+                                                className="w-full bg-surface border border-border rounded-2xl py-4 pl-12 pr-4 text-foreground focus:outline-none focus:border-primary/50 transition-all placeholder:text-foreground/20"
                                                 placeholder="••••••••"
                                             />
                                         </div>
@@ -370,9 +370,9 @@ export default function SignUpPage() {
                 </AnimatePresence>
 
                 {step < 4 && (
-                    <div className="mt-10 pt-8 border-t border-white/5 text-center">
-                        <p className="text-gray-500 font-bold mb-4">{t('already_have_account')}</p>
-                        <Link href="/login" className="text-primary font-black uppercase tracking-widest text-xs hover:text-white transition-all">
+                    <div className="mt-10 pt-8 border-t border-border text-center">
+                        <p className="text-foreground/40 font-bold mb-4">{t('already_have_account')}</p>
+                        <Link href="/login" className="text-primary font-black uppercase tracking-widest text-xs hover:text-primary-dark transition-all">
                             {t('login')}
                         </Link>
                     </div>

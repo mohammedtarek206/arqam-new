@@ -74,7 +74,7 @@ export default function ApplyPage() {
                         className="text-center mb-10"
                     >
                         <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary border border-primary/20 text-xs font-black uppercase tracking-widest mb-4">
-                            IT-SPARK
+                            Arqam Academy
                         </span>
                         <h1 className="text-3xl sm:text-4xl font-black text-white uppercase tracking-tight mb-3">
                             {isRtl ? 'تقديم على شهادة أو تدريب' : 'Apply for Certificate / Training'}

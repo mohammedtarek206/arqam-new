@@ -51,10 +51,10 @@ export default function Reviews() {
 
     if (loading) {
         return (
-            <section className="py-24 bg-dark relative overflow-hidden">
+            <section className="py-24 bg-background relative overflow-hidden">
                 <div className="container mx-auto px-4">
-                    <div className="h-8 w-64 bg-white/5 rounded-xl animate-pulse mx-auto mb-12" />
-                    <div className="max-w-4xl mx-auto h-64 bg-white/5 rounded-[2.5rem] animate-pulse" />
+                    <div className="h-8 w-64 bg-[#102C4E] rounded-xl animate-pulse mx-auto mb-12" />
+                    <div className="max-w-4xl mx-auto h-64 bg-[#102C4E] rounded-[40px] animate-pulse" />
                 </div>
             </section>
         );
@@ -65,10 +65,10 @@ export default function Reviews() {
     const currentReview = reviews[currentIndex];
 
     return (
-        <section className="py-24 bg-dark relative overflow-hidden">
+        <section className="py-24 bg-background relative overflow-hidden border-t border-[#295B8E]/20">
             {/* Background Decorations */}
-            <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[100px] pointer-events-none" />
-            <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-accent/5 rounded-full blur-[100px] pointer-events-none" />
+            <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] pointer-events-none" />
+            <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-accent/10 rounded-full blur-[120px] pointer-events-none" />
 
             <div className="container mx-auto px-4 relative z-10">
                 <div className="text-center mb-16">
@@ -95,7 +95,7 @@ export default function Reviews() {
                                 animate={{ opacity: 1, x: 0, scale: 1 }}
                                 exit={{ opacity: 0, x: -50, scale: 0.95 }}
                                 transition={{ duration: 0.5, ease: "easeOut" }}
-                                className="absolute inset-0 glass p-8 md:p-12 rounded-[2.5rem] border border-white/5 flex flex-col justify-center items-center text-center group hover:border-primary/20 transition-all shadow-2xl"
+                                className="absolute inset-0 bg-[#081629]/80 backdrop-blur-xl p-8 md:p-12 rounded-[40px] border border-[#295B8E] flex flex-col justify-center items-center text-center group hover:border-primary/50 transition-all shadow-2xl"
                             >
                                 <FiMessageSquare className="absolute top-8 left-8 text-white/5 w-24 h-24 -scale-x-100" />
 
@@ -145,14 +145,14 @@ export default function Reviews() {
                         <>
                             <button
                                 onClick={prevReview}
-                                className="absolute left-0 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/5 hover:bg-white/10 rounded-full flex items-center justify-center text-white backdrop-blur-sm border border-white/10 transition-all z-20 hover:scale-110"
+                                className="absolute left-0 top-1/2 -translate-y-1/2 w-12 h-12 bg-surface hover:bg-primary/20 rounded-full flex items-center justify-center text-white backdrop-blur-sm border border-[#295B8E] transition-all z-20 hover:scale-110 shadow-lg"
                                 aria-label="Previous review"
                             >
                                 <FiChevronLeft size={24} />
                             </button>
                             <button
                                 onClick={nextReview}
-                                className="absolute right-0 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/5 hover:bg-white/10 rounded-full flex items-center justify-center text-white backdrop-blur-sm border border-white/10 transition-all z-20 hover:scale-110"
+                                className="absolute right-0 top-1/2 -translate-y-1/2 w-12 h-12 bg-surface hover:bg-primary/20 rounded-full flex items-center justify-center text-white backdrop-blur-sm border border-[#295B8E] transition-all z-20 hover:scale-110 shadow-lg"
                                 aria-label="Next review"
                             >
                                 <FiChevronRight size={24} />
@@ -166,8 +166,8 @@ export default function Reviews() {
                                         onClick={() => setCurrentIndex(index)}
                                         aria-label={`Go to review ${index + 1}`}
                                         className={`h-2 rounded-full transition-all duration-300 ${index === currentIndex
-                                                ? 'w-8 bg-primary shadow-[0_0_10px_rgba(0,106,90,0.5)]'
-                                                : 'w-2 bg-white/20 hover:bg-white/40'
+                                            ? 'w-8 bg-primary shadow-[0_0_10px_rgba(0,106,90,0.5)]'
+                                            : 'w-2 bg-white/20 hover:bg-white/40'
                                             }`}
                                     />
                                 ))}

@@ -1,56 +1,54 @@
-/** Central SEO & brand configuration for IT-SPARK */
+/** Central SEO & brand configuration for Arqam Academy */
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '') || 'https://it-spark.com';
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, '') || 'https://arqamacademic.com';
 
 export const BRAND = {
-  name: 'IT-SPARK',
-  alternateName: ['IT Spark', 'IT Spark Academy', 'IT Spark Egypt', 'IT Spark Courses'],
-  slogan: 'THERE IS MUCH MORE TO LEARN',
-  taglineEn: 'Professional Technology Learning Platform',
+  name: 'Arqam Academy',
+  alternateName: ['Arqam Academy', 'Arqam', 'أرقام أكاديمي'],
+  slogan: 'Professional Academy for Programming, Cybersecurity & AI',
+  taglineEn:
+    'Professional Academy for Programming, Cybersecurity, Artificial Intelligence, Business, Languages, Digital Marketing, Graphic Design & Professional Training.',
   taglineAr:
-    'منصة تعليمية احترافية لتعلم البرمجة، الذكاء الاصطناعي، تحليل البيانات، الأمن السيبراني، الشبكات، التصميم، والتسويق الرقمي',
-  email: 'itspark2018@gmail.com',
-  phone: '+201010710656',
+    'أكاديمية متخصصة للتدريب الاحترافي في البرمجة، الأمن السيبراني، الذكاء الاصطناعي، الأعمال، اللغات، التسويق الرقمي، الجرافيك، والتدريب المهني.',
+  email: 'contact@arqamacademic.com',
+  phone: '+201008465861',
   address: {
     streetAddress:
-      'شارع المكتبات أعلي صيدلية منال الريفي، أبراج الزراعيين - برج أ، الدور الثاني',
-    addressLocality: 'أسيوط',
-    addressRegion: 'أسيوط',
+      'أرض الحرية خلف سور الجامعة بجوار مستشفى دار العيون',
+    addressLocality: 'بني سويف',
+    addressRegion: 'بني سويف',
     addressCountry: 'EG',
   },
 } as const;
 
 export const DEFAULT_KEYWORDS = [
-  'IT Spark',
-  'IT-SPARK',
-  'IT Spark Academy',
-  'IT Spark Courses',
-  'IT Spark Egypt',
-  'كورسات برمجة',
-  'AI Courses',
-  'Cyber Security',
+  'Arqam Academy',
+  'أرقام أكاديمي',
+  'arqamacademic.com',
+  'Arqam Academy Egypt',
+  'أكاديمية بني سويف',
+  'كورسات برمجة بني سويف',
+  'تدريب تكنولوجيا بني سويف',
+  'AI Courses Egypt',
+  'Cyber Security Egypt',
   'React',
-  'Angular',
   'Python',
   'ICDL',
   'CCNA',
-  'THERE IS MUCH MORE TO LEARN',
+  'Professional Academy Beni Suef',
 ];
 
 export const HOME_METADATA = {
-  title: 'IT-SPARK | Learn Programming, AI, Cyber Security & Tech Courses',
+  title: 'Arqam Academy | Learn Programming, AI, Cyber Security & Tech Courses',
   description: BRAND.taglineAr,
-  h1: 'IT-SPARK | THERE IS MUCH MORE TO LEARN',
+  h1: 'Arqam Academy | Professional Training & Courses',
   h2: 'أفضل منصة لتعلم البرمجة والذكاء الاصطناعي والأمن السيبراني',
 };
 
 export const SOCIAL_LINKS = {
   facebook: process.env.NEXT_PUBLIC_FACEBOOK_URL || '',
-  linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || '',
-  twitter: process.env.NEXT_PUBLIC_TWITTER_URL || '',
-  youtube: process.env.NEXT_PUBLIC_YOUTUBE_URL || '',
   instagram: process.env.NEXT_PUBLIC_INSTAGRAM_URL || '',
-  github: process.env.NEXT_PUBLIC_GITHUB_URL || '',
+  tiktok: process.env.NEXT_PUBLIC_TIKTOK_URL || '',
 };
 
 export const OG_IMAGE = '/logo.png';

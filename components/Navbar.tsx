@@ -27,9 +27,9 @@ import {
   FiBriefcase,
   FiShoppingCart,
   FiFacebook,
-  FiYoutube,
   FiInstagram,
 } from 'react-icons/fi';
+import { FaWhatsapp, FaTiktok } from 'react-icons/fa';
 import { getCartCount, CART_UPDATE_EVENT } from '@/lib/cart';
 import SearchBox from './SearchBox';
 
@@ -199,17 +199,17 @@ export default function Navbar() {
 
   const linkClass = (href: string, mobile = false) =>
     cn(
-      'font-bold transition-all',
+      'font-bold transition-all relative group',
       mobile
         ? 'flex items-center gap-4 px-4 py-3.5 rounded-2xl text-base min-h-[48px] touch-manipulation'
-        : 'px-3 py-2 rounded-xl text-sm block',
+        : 'px-4 py-2 rounded-xl text-sm block flex items-center justify-center',
       isActive(href)
         ? mobile
           ? 'bg-primary/15 text-primary'
-          : 'bg-primary/10 text-primary'
+          : 'text-primary after:absolute after:bottom-[-4px] after:left-1/2 after:-translate-x-1/2 after:w-1/2 after:h-[2px] after:bg-gradient-to-r after:from-primary after:to-accent after:rounded-full'
         : mobile
-          ? 'text-foreground hover:bg-foreground/5 active:bg-foreground/10'
-          : 'text-foreground/60 hover:text-foreground hover:bg-foreground/5'
+          ? 'text-foreground hover:bg-white/5 active:bg-white/10'
+          : 'text-muted hover:text-primary hover:bg-white/5'
     );
 
   if (!mounted || isDashboardPage) return null;
@@ -247,13 +247,13 @@ export default function Navbar() {
             <div className="flex items-center justify-between px-5 py-4 border-b border-border shrink-0 safe-area-top">
               <Link href="/" onClick={closeMenu} className="flex items-center gap-2.5">
                 <div className="relative w-10 h-10 shrink-0">
-                  <Image src="/logo.png" alt="IT-SPARK" fill className="object-contain" />
+                  <Image src="/logo.png" alt="Arqam Academy" fill className="object-contain" unoptimized={true} />
                 </div>
                 <span
                   className="font-black text-lg uppercase tracking-tight text-foreground"
                   dir="ltr"
                 >
-                  IT-SPARK
+                  Arqam Academy
                 </span>
               </Link>
               <button
@@ -268,7 +268,7 @@ export default function Navbar() {
 
             {/* Scrollable links */}
             <nav className="flex-1 overflow-y-auto overflow-x-hidden overscroll-contain px-4 py-5 space-y-1">
-              
+
               <div className="mb-4">
                 <SearchBox mobile={true} />
               </div>
@@ -301,14 +301,14 @@ export default function Navbar() {
 
               {/* Mobile Social Links */}
               <div className="flex items-center justify-center gap-6 py-4">
-                <a href="https://www.facebook.com/itsparkk" target="_blank" rel="noopener noreferrer" className="text-foreground/50 hover:text-[#1877F2] transition-colors">
+                <a href={process.env.NEXT_PUBLIC_FACEBOOK_URL || 'https://facebook.com'} target="_blank" rel="noopener noreferrer" className="text-foreground/50 hover:text-[#1877F2] transition-colors">
                   <FiFacebook className="w-6 h-6" />
                 </a>
-                <a href="http://www.youtube.com/@itspark2129" target="_blank" rel="noopener noreferrer" className="text-foreground/50 hover:text-[#FF0000] transition-colors">
-                  <FiYoutube className="w-6 h-6" />
-                </a>
-                <a href="https://www.instagram.com/itspark.training" target="_blank" rel="noopener noreferrer" className="text-foreground/50 hover:text-[#E4405F] transition-colors">
+                <a href={process.env.NEXT_PUBLIC_INSTAGRAM_URL || 'https://instagram.com'} target="_blank" rel="noopener noreferrer" className="text-foreground/50 hover:text-[#E4405F] transition-colors">
                   <FiInstagram className="w-6 h-6" />
+                </a>
+                <a href={process.env.NEXT_PUBLIC_TIKTOK_URL || 'https://tiktok.com'} target="_blank" rel="noopener noreferrer" className="text-foreground/50 hover:text-black transition-colors">
+                  <FaTiktok className="w-6 h-6" />
                 </a>
               </div>
 
@@ -390,8 +390,8 @@ export default function Navbar() {
         className={cn(
           'fixed top-0 inset-x-0 z-[100] transition-all duration-300',
           scrolled
-            ? 'bg-background/95 backdrop-blur-xl shadow-md border-b border-border'
-            : 'bg-background/70 backdrop-blur-lg border-b border-transparent'
+            ? 'bg-[#071A2F]/80 backdrop-blur-xl shadow-lg border-b border-[#295B8E]/50'
+            : 'bg-[#071A2F]/50 backdrop-blur-md border-b border-transparent'
         )}
       >
         <div className="container mx-auto px-3 sm:px-4">
@@ -402,20 +402,20 @@ export default function Navbar() {
               className="flex items-center gap-2 shrink-0 min-w-0 group touch-manipulation"
             >
               <div className="relative w-11 h-11 sm:w-14 sm:h-14 lg:w-16 lg:h-16 shrink-0 group-hover:scale-105 transition-transform">
-                <Image src="/logo.png" alt="IT-SPARK Logo" fill className="object-contain" priority />
+                <Image src="/logo.png" alt="Arqam Academy Logo" fill className="object-contain" priority unoptimized={true} />
               </div>
               <div className="hidden sm:flex flex-col justify-center min-w-0">
                 <span
                   className="text-lg lg:text-xl font-black bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent uppercase tracking-tight leading-none truncate"
                   dir="ltr"
                 >
-                  IT-SPARK
+                  Arqam Academy
                 </span>
                 <span
                   className="text-[8px] lg:text-[9px] font-black text-foreground/40 uppercase tracking-widest hidden md:block"
                   dir="ltr"
                 >
-                  THERE IS MUCH MORE TO LEARN
+                  Professional Training & Courses
                 </span>
               </div>
             </Link>
@@ -432,10 +432,10 @@ export default function Navbar() {
                           setActiveDropdown(activeDropdown === link.label ? null : link.label)
                         }
                         className={cn(
-                          'px-3 py-2 rounded-xl text-sm font-bold flex items-center gap-1 transition-all whitespace-nowrap',
+                          'px-4 py-2 rounded-xl text-sm font-bold flex items-center gap-1 transition-all whitespace-nowrap',
                           activeDropdown === link.label
                             ? 'bg-primary/10 text-primary'
-                            : 'text-foreground/60 hover:text-foreground hover:bg-foreground/5'
+                            : 'text-muted hover:text-primary hover:bg-white/5'
                         )}
                       >
                         {link.label}
@@ -452,7 +452,7 @@ export default function Navbar() {
                             initial={{ opacity: 0, y: 8 }}
                             animate={{ opacity: 1, y: 0 }}
                             exit={{ opacity: 0, y: 8 }}
-                            className="absolute top-full mt-1 w-52 glass border border-border rounded-2xl shadow-2xl p-2 start-0 z-50"
+                            className="absolute top-full mt-1 w-52 bg-surface/90 backdrop-blur-lg border border-border rounded-[20px] shadow-2xl p-2 start-0 z-50"
                           >
                             {link.dropdown.map((item) => (
                               <Link
@@ -565,14 +565,14 @@ export default function Navbar() {
 
               {/* Desktop Social Links */}
               <div className="hidden lg:flex items-center gap-3 px-2 border-s border-border mx-1">
-                <a href="https://www.facebook.com/itsparkk" target="_blank" rel="noopener noreferrer" className="text-foreground/40 hover:text-[#1877F2] transition-colors">
+                <a href={process.env.NEXT_PUBLIC_FACEBOOK_URL || 'https://facebook.com'} target="_blank" rel="noopener noreferrer" className="text-foreground/40 hover:text-[#1877F2] transition-colors">
                   <FiFacebook className="w-[18px] h-[18px]" />
                 </a>
-                <a href="http://www.youtube.com/@itspark2129" target="_blank" rel="noopener noreferrer" className="text-foreground/40 hover:text-[#FF0000] transition-colors">
-                  <FiYoutube className="w-[18px] h-[18px]" />
-                </a>
-                <a href="https://www.instagram.com/itspark.training" target="_blank" rel="noopener noreferrer" className="text-foreground/40 hover:text-[#E4405F] transition-colors">
+                <a href={process.env.NEXT_PUBLIC_INSTAGRAM_URL || 'https://instagram.com'} target="_blank" rel="noopener noreferrer" className="text-foreground/40 hover:text-[#E4405F] transition-colors">
                   <FiInstagram className="w-[18px] h-[18px]" />
+                </a>
+                <a href={process.env.NEXT_PUBLIC_TIKTOK_URL || 'https://tiktok.com'} target="_blank" rel="noopener noreferrer" className="text-foreground/40 hover:text-black transition-colors">
+                  <FaTiktok className="w-[18px] h-[18px]" />
                 </a>
               </div>
 

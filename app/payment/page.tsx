@@ -195,7 +195,7 @@ export default function PaymentPage() {
                                         <div className="bg-black/20 border border-white/10 rounded-2xl p-6 space-y-4">
                                             <p className="text-sm text-gray-400 text-center mb-4">Transfer the exact amount to the following InstaPay account:</p>
                                             <div className="bg-white/5 p-4 rounded-xl flex justify-between items-center">
-                                                <span className="text-white font-mono font-bold">itspark@instapay</span>
+                                                <span className="text-white font-mono font-bold">arqamacademy@instapay</span>
                                             </div>
                                             <div>
                                                 <label className="block text-[10px] font-black uppercase tracking-widest text-gray-500 mb-2 ml-1">Your InstaPay Handle</label>

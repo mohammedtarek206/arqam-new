@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { createPageMetadata } from '@/lib/seo/metadata';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Contact IT-SPARK',
-  description: 'Contact IT Spark Academy — Assiut, Egypt. Courses, trainings & support.',
+  title: 'Contact Arqam Academy',
+  description: 'Contact Arqam Academy — Assiut, Egypt. Courses, trainings & support.',
   path: '/contact',
 });
 

@@ -44,11 +44,14 @@ export function educationalOrganizationJsonLd() {
     sameAs: socialProfiles().length ? socialProfiles() : undefined,
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'IT-SPARK Courses & Trainings',
+      name: 'Arqam Academy Courses & Trainings',
       itemListElement: [
         { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Programming Courses' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'AI & Data Science' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Cyber Security' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Business & Languages' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Digital Marketing' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Course', name: 'Graphic Design' } },
       ],
     },
   };

@@ -56,14 +56,15 @@ export default function StudentSidebar({ isOpen, onClose }: { isOpen?: boolean; 
                         <div className="relative w-20 h-20 md:w-24 md:h-24 flex items-center justify-center group-hover:scale-105 transition-transform duration-500">
                             <Image
                                 src="/logo.png"
-                                alt="IT-SPARK Logo"
+                                alt="Logo"
                                 fill
                                 className="object-contain"
+                                unoptimized={true}
                                 priority
                             />
                         </div>
                         <div className="text-center">
-                            <span className="text-xl md:text-2xl font-black text-foreground uppercase tracking-tighter block leading-none" dir="ltr">IT-SPARK</span>
+                            <span className="text-xl md:text-2xl font-black text-foreground uppercase tracking-tighter block leading-none" dir="ltr">Arqam Academy</span>
                             <span className="inline-block mt-3 px-3 py-1 bg-primary/10 text-primary text-[9px] font-black uppercase tracking-widest rounded-full border border-primary/20 shadow-sm">
                                 {t('role_student')}
                             </span>

@@ -9,16 +9,16 @@ export async function GET() {
     try {
         await connectDB();
 
-        const adminEmail = 'admin@it-spark.com';
+        const adminEmail = 'admin@arqamacademy.com';
         const existingAdmin = await User.findOne({ email: adminEmail });
 
         if (existingAdmin) {
             return NextResponse.json({ message: 'Admin already exists' });
         }
 
-        const hashedPassword = await bcrypt.hash('admin123', 10);
+        const hashedPassword = await bcrypt.hash('admin_arqam_123', 10);
         await User.create({
-            name: 'Platform Admin',
+            name: 'Admin Arqam Academy',
             email: adminEmail,
             password: hashedPassword,
             role: 'admin',

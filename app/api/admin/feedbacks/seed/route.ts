@@ -6,7 +6,7 @@ const seedData = [
     {
         name: 'أحمد محمود',
         role: 'Full Stack Developer',
-        text: 'بفضل تدريب IT-SPARK، تمكنت من بناء خبرة عملية قوية مكنتني من الحصول على وظيفة في شركة تقنية عالمية بعد التخرج مباشرة.',
+        text: 'بفضل تدريب Arqam Academy، تمكنت من بناء خبرة عملية قوية مكنتني من الحصول على وظيفة في شركة تقنية عالمية بعد التخرج مباشرة.',
         rating: 5,
         isVisible: true,
         order: 1
@@ -32,7 +32,7 @@ const seedData = [
 export async function GET() {
     try {
         await connectDB();
-        
+
         // Check if data already exists
         const count = await Feedback.countDocuments();
         if (count > 0) {

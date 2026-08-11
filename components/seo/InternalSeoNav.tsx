@@ -4,13 +4,13 @@ import { BRAND } from '@/lib/seo/config';
 /** Crawlable internal links for brand & topical authority */
 export default function InternalSeoNav() {
   const links = [
-    { href: '/', label: 'IT-SPARK Home' },
-    { href: '/courses', label: 'IT Spark Courses' },
-    { href: '/training-courses', label: 'IT Spark Trainings' },
-    { href: '/jobs', label: 'IT Spark Jobs' },
-    { href: '/apply', label: 'Apply — IT-SPARK' },
-    { href: '/about', label: 'About IT-SPARK' },
-    { href: '/contact', label: 'Contact IT-SPARK' },
+    { href: '/', label: 'Arqam Academy Home' },
+    { href: '/courses', label: 'Arqam Academy Courses' },
+    { href: '/training-courses', label: 'Arqam Academy Trainings' },
+    { href: '/jobs', label: 'Arqam Academy Jobs' },
+    { href: '/apply', label: 'Apply — Arqam Academy' },
+    { href: '/about', label: 'About Arqam Academy' },
+    { href: '/contact', label: 'Contact Arqam Academy' },
   ];
 
   return (

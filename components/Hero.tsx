@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { FiCode, FiShield, FiCpu, FiPlay, FiArrowRight, FiUsers, FiBookOpen } from 'react-icons/fi';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useLanguage } from '@/lib/LanguageContext';
 
 function getYouTubeId(url: string): string | null {
@@ -30,7 +31,7 @@ export default function Hero() {
       .then(data => {
         if (data.introVideoUrl) setVideoUrl(data.introVideoUrl);
       })
-      .catch(() => {});
+      .catch(() => { });
   }, []);
 
   const youtubeId = videoUrl ? getYouTubeId(videoUrl) : null;
@@ -39,8 +40,8 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-background pt-24 pb-12">
       {/* Animated Background Grid */}
-      <div className="absolute inset-0 cyber-grid opacity-5 pointer-events-none" />
-      <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-accent/10 pointer-events-none" />
+      <div className="absolute inset-0 cyber-grid opacity-10 pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-br from-primary-dark/20 via-background to-accent/5 pointer-events-none" />
 
       {/* Floating Orbs */}
       <div className="absolute top-1/4 left-10 w-72 h-72 bg-primary/20 rounded-full blur-3xl animate-pulse pointer-events-none" />
@@ -57,13 +58,24 @@ export default function Hero() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary font-semibold text-sm mb-6"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary font-bold text-sm mb-6"
             >
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
               {isRtl ? '🚀 ابدأ رحلتك التقنية اليوم' : '🚀 Start Your Tech Journey Today'}
             </motion.div>
 
-            {/* Main Heading */}
+            {/* Main Heading & Logo */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5 }}
+              className="flex justify-center lg:justify-start mb-4"
+            >
+              <div className="relative w-28 h-28 md:w-36 md:h-36 drop-shadow-2xl hover:scale-105 transition-transform duration-300">
+                <Image src="/logo.png" alt="Arqam Academy Logo" fill className="object-contain" priority unoptimized={true} />
+              </div>
+            </motion.div>
+
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -71,8 +83,8 @@ export default function Hero() {
               className="text-5xl sm:text-6xl md:text-7xl font-extrabold mb-3 leading-tight"
               dir="ltr"
             >
-              <span className="bg-gradient-to-r from-primary via-emerald-400 to-accent bg-clip-text text-transparent">
-                IT-SPARK
+              <span className="bg-gradient-to-r from-primary to-accent-light bg-clip-text text-transparent">
+                Arqam Academy
               </span>
             </motion.h1>
 
@@ -113,7 +125,7 @@ export default function Hero() {
             >
               <Link
                 href="/signup"
-                className="group inline-flex items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-primary to-emerald-500 rounded-full text-white font-bold text-lg hover:scale-105 hover:shadow-xl hover:shadow-primary/30 transition-all duration-300"
+                className="group inline-flex items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-primary-dark to-primary rounded-2xl text-white font-bold text-lg hover:from-primary hover:to-accent hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/30 transition-all duration-300"
               >
                 {t('start_journey')}
                 <FiArrowRight className="group-hover:translate-x-1 transition-transform" />
@@ -121,7 +133,7 @@ export default function Hero() {
 
               <button
                 onClick={() => setShowVideo(true)}
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-primary/40 rounded-full text-foreground font-bold text-lg hover:border-primary hover:bg-primary/10 transition-all duration-300 backdrop-blur-sm"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-primary rounded-2xl text-white font-bold text-lg hover:bg-primary/20 hover:-translate-y-1 transition-all duration-300 backdrop-blur-sm"
               >
                 <span className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
                   <FiPlay className="text-primary ml-0.5" size={14} />

@@ -63,14 +63,14 @@ export default function AdminLoginPage() {
                     >
                         <Image
                             src="/logo.png"
-                            alt="IT-SPARK Admin"
+                            alt="Arqam Academy Admin"
                             fill
                             className="object-contain"
                             priority
                         />
                     </motion.div>
                     <h1 className="text-4xl font-black text-foreground tracking-tighter mb-2 uppercase">Admin Portal</h1>
-                    <p className="text-foreground/40 font-medium text-sm">Enter your credentials to manage IT-SPARK</p>
+                    <p className="text-foreground/40 font-medium text-sm">Enter your credentials to manage Arqam Academy</p>
                 </div>
 
                 <div className="glass p-10 rounded-[3rem] border border-border bg-surface/[0.5] shadow-2xl relative backdrop-blur-xl">
@@ -100,7 +100,7 @@ export default function AdminLoginPage() {
                                     value={email}
                                     onChange={(e) => setEmail(e.target.value)}
                                     className="block w-full bg-surface border border-border rounded-2xl py-4 pl-12 pr-4 text-foreground placeholder-foreground/20 focus:outline-none focus:border-primary font-bold transition-all outline-none"
-                                    placeholder="admin@it-spark.com"
+                                    placeholder="admin@arqamacademy.com"
                                     required
                                 />
                             </div>
@@ -141,7 +141,7 @@ export default function AdminLoginPage() {
                 </div>
 
                 <p className="text-center mt-8 text-[10px] font-black text-foreground/20 uppercase tracking-[0.3em]">
-                    IT-SPARK Platform Administration v2.0
+                    Arqam Academy Platform Administration v2.0
                 </p>
             </motion.div>
         </div>

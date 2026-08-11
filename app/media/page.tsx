@@ -60,14 +60,14 @@ export default function MediaPage() {
         <div className="min-h-screen bg-dark pt-32 pb-20">
             {/* Header Section */}
             <div className="container mx-auto px-4 mb-16 text-center">
-                <motion.h1 
+                <motion.h1
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     className="text-4xl md:text-5xl font-black text-white uppercase tracking-tight mb-6"
                 >
-                    IT-SPARK <span className="text-primary">Gallery</span>
+                    Arqam Academy <span className="text-primary">Gallery</span>
                 </motion.h1>
-                <motion.p 
+                <motion.p
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.1 }}
@@ -86,11 +86,10 @@ export default function MediaPage() {
                         animate={{ opacity: 1, scale: 1 }}
                         transition={{ delay: i * 0.05 }}
                         onClick={() => handleCategoryChange(cat)}
-                        className={`px-6 py-2.5 rounded-xl font-bold text-sm uppercase tracking-widest transition-all ${
-                            activeCategory === cat 
-                            ? 'bg-primary text-white shadow-lg shadow-primary/30'
-                            : 'bg-white/5 text-gray-400 hover:bg-white/10 hover:text-white'
-                        }`}
+                        className={`px-6 py-2.5 rounded-xl font-bold text-sm uppercase tracking-widest transition-all ${activeCategory === cat
+                                ? 'bg-primary text-white shadow-lg shadow-primary/30'
+                                : 'bg-white/5 text-gray-400 hover:bg-white/10 hover:text-white'
+                            }`}
                     >
                         {cat}
                     </motion.button>
@@ -99,7 +98,7 @@ export default function MediaPage() {
 
             {/* Masonry Grid */}
             <div className="container mx-auto px-4">
-                <motion.div 
+                <motion.div
                     layout
                     className="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-6 space-y-6"
                 >
@@ -135,7 +134,7 @@ export default function MediaPage() {
                         ))}
                     </AnimatePresence>
                 </motion.div>
-                
+
                 {loading && (
                     <div className="py-24 flex justify-center">
                         <div className="w-10 h-10 border-4 border-primary border-t-transparent rounded-full animate-spin" />
@@ -151,7 +150,7 @@ export default function MediaPage() {
             {/* Pagination */}
             {totalPages > 1 && (
                 <div className="container mx-auto px-4 mt-16 flex items-center justify-center gap-4">
-                    <button 
+                    <button
                         disabled={page === 1}
                         onClick={() => setPage(p => Math.max(1, p - 1))}
                         className="p-3 bg-white/5 rounded-xl text-white hover:bg-white/10 disabled:opacity-30 transition-all border border-white/5"
@@ -161,7 +160,7 @@ export default function MediaPage() {
                     <span className="text-gray-400 font-black uppercase tracking-widest text-xs">
                         Page {page} of {totalPages}
                     </span>
-                    <button 
+                    <button
                         disabled={page === totalPages}
                         onClick={() => setPage(p => Math.min(totalPages, p + 1))}
                         className="p-3 bg-white/5 rounded-xl text-white hover:bg-white/10 disabled:opacity-30 transition-all border border-white/5"
@@ -181,14 +180,14 @@ export default function MediaPage() {
                         onClick={() => setLightboxItem(null)}
                         className="fixed inset-0 z-50 flex items-center justify-center bg-black/95 backdrop-blur-sm p-4 md:p-8"
                     >
-                        <button 
+                        <button
                             className="absolute top-6 right-6 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-all z-[60]"
                             onClick={() => setLightboxItem(null)}
                         >
                             <FiX size={24} />
                         </button>
-                        
-                        <motion.div 
+
+                        <motion.div
                             initial={{ scale: 0.9, y: 20 }}
                             animate={{ scale: 1, y: 0 }}
                             exit={{ scale: 0.9, y: 20 }}
@@ -196,15 +195,15 @@ export default function MediaPage() {
                             className="relative max-w-5xl w-full aspect-video bg-black rounded-2xl overflow-hidden shadow-2xl border border-white/10 flex items-center justify-center"
                         >
                             {lightboxItem.type === 'video' && lightboxItem.videoUrl ? (
-                                <video 
-                                    src={lightboxItem.videoUrl} 
-                                    controls 
-                                    autoPlay 
+                                <video
+                                    src={lightboxItem.videoUrl}
+                                    controls
+                                    autoPlay
                                     className="w-full h-full outline-none"
                                 />
                             ) : (
-                                <SafeImage 
-                                    src={lightboxItem.imageUrl} 
+                                <SafeImage
+                                    src={lightboxItem.imageUrl}
                                     alt={lightboxItem.title}
                                     className="w-full h-full object-contain"
                                 />

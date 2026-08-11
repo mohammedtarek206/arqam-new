@@ -44,7 +44,7 @@ export default function AdminJobsPage() {
         try {
             const method = editingJob ? 'PATCH' : 'POST';
             const url = editingJob ? `/api/jobs/${editingJob._id}` : '/api/jobs';
-            
+
             const payload = {
                 ...formData,
                 requirements: formData.requirements.split('\n').filter(r => r.trim() !== '')
@@ -222,7 +222,7 @@ export default function AdminJobsPage() {
                                                 value={formData.company}
                                                 onChange={e => setFormData({ ...formData, company: e.target.value })}
                                                 className="w-full bg-white/5 border border-white/10 rounded-2xl p-4 text-white font-bold focus:outline-none focus:border-primary/50 transition-all"
-                                                placeholder="e.g. IT Spark"
+                                                placeholder="e.g. Arqam Academy"
                                             />
                                         </div>
                                     </div>

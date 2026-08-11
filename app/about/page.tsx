@@ -2,8 +2,9 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FiTarget, FiEye, FiAward, FiUsers, FiStar, FiGlobe, FiPhone } from 'react-icons/fi';
-import { FiFacebook, FiYoutube, FiInstagram } from 'react-icons/fi';
+import { FiTarget, FiEye, FiAward, FiUsers, FiStar, FiGlobe, FiMapPin } from 'react-icons/fi';
+import { FiFacebook, FiInstagram } from 'react-icons/fi';
+import { FaWhatsapp, FaTiktok } from 'react-icons/fa';
 
 export default function AboutPage() {
     return (
@@ -15,7 +16,7 @@ export default function AboutPage() {
 
                 <div className="max-w-4xl text-center mx-auto">
                     <h1 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter leading-[1.1] mb-6">
-                        About <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">IT-SPARK</span>
+                        About <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">Arqam Academy</span>
                     </h1>
                     <p className="text-lg md:text-xl text-gray-400 font-medium leading-relaxed" dir="rtl">
                         شركة تدريب تأسست عام 2017، تقدم التدريب في المجالات التكنولوجية واللغات للكبار والأطفال. نهدف إلى سد الفجوة بين التعليم النظري ومتطلبات سوق العمل من خلال برامج تدريبية عملية ومبتكرة.
@@ -53,7 +54,7 @@ export default function AboutPage() {
                         </div>
                         <h2 className="text-2xl font-black text-white uppercase tracking-tight mb-4" dir="rtl">رؤيتنا (Vision)</h2>
                         <p className="text-gray-400 font-medium leading-relaxed text-lg" dir="rtl">
-                            أن تصبح IT-SPARK أكاديمية عالمية تقدم خدمات التدريب وتكنولوجيا المعلومات في العديد من المواقع المختلفة حول العالم.
+                            أن تصبح Arqam Academy أكاديمية عالمية تقدم خدمات التدريب وتكنولوجيا المعلومات في العديد من المواقع المختلفة حول العالم.
                         </p>
                     </motion.div>
 
@@ -111,7 +112,7 @@ export default function AboutPage() {
                 <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                     {/* Facebook */}
                     <motion.a
-                        href="https://www.facebook.com/itsparkk"
+                        href={process.env.NEXT_PUBLIC_FACEBOOK_URL || 'https://facebook.com'}
                         target="_blank"
                         rel="noopener noreferrer"
                         whileHover={{ scale: 1.03 }}
@@ -121,27 +122,27 @@ export default function AboutPage() {
                             <FiFacebook className="text-3xl text-[#1877F2]" />
                         </div>
                         <h3 className="text-lg font-bold text-white mb-1">Facebook</h3>
-                        <p className="text-sm text-gray-400 font-medium">@itsparkk</p>
+                        <p className="text-sm text-gray-400 font-medium">Arqam Academy</p>
                     </motion.a>
 
-                    {/* YouTube */}
+                    {/* TikTok */}
                     <motion.a
-                        href="http://www.youtube.com/@itspark2129"
+                        href={process.env.NEXT_PUBLIC_TIKTOK_URL || 'https://tiktok.com'}
                         target="_blank"
                         rel="noopener noreferrer"
                         whileHover={{ scale: 1.03 }}
-                        className="glass p-8 rounded-3xl border border-white/5 hover:border-[#FF0000]/30 transition-all flex flex-col items-center text-center group"
+                        className="glass p-8 rounded-3xl border border-white/5 hover:border-white/20 transition-all flex flex-col items-center text-center group"
                     >
-                        <div className="w-16 h-16 rounded-2xl bg-[#FF0000]/10 flex items-center justify-center mb-4 group-hover:bg-[#FF0000]/20 transition-colors">
-                            <FiYoutube className="text-3xl text-[#FF0000]" />
+                        <div className="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center mb-4 group-hover:bg-white/20 transition-colors">
+                            <FaTiktok className="text-3xl text-white" />
                         </div>
-                        <h3 className="text-lg font-bold text-white mb-1">YouTube</h3>
-                        <p className="text-sm text-gray-400 font-medium">@itspark2129</p>
+                        <h3 className="text-lg font-bold text-white mb-1">TikTok</h3>
+                        <p className="text-sm text-gray-400 font-medium">@arqam.academy</p>
                     </motion.a>
 
                     {/* Instagram */}
                     <motion.a
-                        href="https://www.instagram.com/itspark.training"
+                        href={process.env.NEXT_PUBLIC_INSTAGRAM_URL || 'https://instagram.com'}
                         target="_blank"
                         rel="noopener noreferrer"
                         whileHover={{ scale: 1.03 }}
@@ -151,21 +152,24 @@ export default function AboutPage() {
                             <FiInstagram className="text-3xl text-[#E4405F]" />
                         </div>
                         <h3 className="text-lg font-bold text-white mb-1">Instagram</h3>
-                        <p className="text-sm text-gray-400 font-medium">@itspark.training</p>
+                        <p className="text-sm text-gray-400 font-medium">@arqam_co</p>
                     </motion.a>
 
-                    {/* Vodafone Cash */}
-                    <motion.div
+                    {/* WhatsApp */}
+                    <motion.a
+                        href="https://wa.me/201008465861"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         whileHover={{ scale: 1.03 }}
-                        className="glass p-8 rounded-3xl border border-white/5 hover:border-red-500/30 transition-all flex flex-col items-center text-center group cursor-default"
+                        className="glass p-8 rounded-3xl border border-white/5 hover:border-[#25D366]/30 transition-all flex flex-col items-center text-center group"
                     >
-                        <div className="w-16 h-16 rounded-2xl bg-red-500/10 flex items-center justify-center mb-4 group-hover:bg-red-500/20 transition-colors">
-                            <FiPhone className="text-3xl text-red-400" />
+                        <div className="w-16 h-16 rounded-2xl bg-[#25D366]/10 flex items-center justify-center mb-4 group-hover:bg-[#25D366]/20 transition-colors">
+                            <FaWhatsapp className="text-3xl text-[#25D366]" />
                         </div>
-                        <h3 className="text-lg font-bold text-white mb-1">Vodafone Cash</h3>
-                        <p className="text-base font-black text-red-400 tracking-widest" dir="ltr">01010710656</p>
-                        <p className="text-xs text-gray-500 font-medium mt-1" dir="rtl">للدفع والاستفسار</p>
-                    </motion.div>
+                        <h3 className="text-lg font-bold text-white mb-1">WhatsApp</h3>
+                        <p className="text-base font-black text-[#25D366] tracking-widest" dir="ltr">+20 10 08465861</p>
+                        <p className="text-xs text-gray-500 font-medium mt-1" dir="rtl">للتواصل والاستفسار</p>
+                    </motion.a>
                 </div>
             </section>
 
@@ -209,7 +213,7 @@ export default function AboutPage() {
 
                 <div className="grid md:grid-cols-2 gap-8">
                     {[
-                        { name: 'أحمد محمود', role: 'Full Stack Developer', story: 'بفضل تدريب IT-SPARK، تمكنت من بناء خبرة عملية قوية مكنتني من الحصول على وظيفة في شركة تقنية عالمية بعد التخرج مباشرة.' },
+                        { name: 'أحمد محمود', role: 'Full Stack Developer', story: 'بفضل تدريب Arqam Academy، تمكنت من بناء خبرة عملية قوية مكنتني من الحصول على وظيفة في شركة تقنية عالمية بعد التخرج مباشرة.' },
                         { name: 'سارة خالد', role: 'UI/UX Designer', story: 'الكورسات هنا لا تعتمد على النظريات فقط، بل على التطبيق العملي المستمر مما أهلني لبناء بورتفوليو قوي وبدء عملي الحر.' }
                     ].map((story, i) => (
                         <div key={i} className="bg-gradient-to-br from-white/5 to-transparent border border-white/10 p-8 rounded-[2rem] relative">

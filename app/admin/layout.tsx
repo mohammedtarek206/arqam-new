@@ -118,13 +118,14 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                     <div className="relative w-16 h-16 md:w-20 md:h-20 flex items-center justify-center shrink-0">
                         <Image
                             src="/logo.png"
-                            alt="IT-SPARK Admin Panel"
+                            alt="Arqam Academy Admin Panel"
                             fill
                             className="object-contain"
+                            unoptimized={true}
                         />
                     </div>
                     <div className={`overflow-hidden whitespace-nowrap`}>
-                        <span className="text-sm font-black text-foreground uppercase tracking-widest block leading-none" dir="ltr">IT-SPARK</span>
+                        <span className="text-sm font-black text-foreground uppercase tracking-widest block leading-none" dir="ltr">Arqam Academy</span>
                         <span className="text-[10px] font-black text-primary uppercase tracking-widest">Admin Panel</span>
                     </div>
                 </div>
@@ -132,9 +133,10 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                     <div className="relative w-12 h-12 md:w-16 md:h-16 mx-auto flex items-center justify-center">
                         <Image
                             src="/logo.png"
-                            alt="IT-SPARK Admin Panel"
+                            alt="Arqam Academy Admin Panel"
                             fill
                             className="object-contain"
+                            unoptimized={true}
                         />
                     </div>
                 )}

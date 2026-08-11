@@ -8,9 +8,9 @@ export const runtime = 'nodejs';
 
 // Initialize Cloudinary with user's credentials
 cloudinary.config({
-  cloud_name: 'dcyyo6tas',
-  api_key: '247213962127359',
-  api_secret: 'b-WZ-KVreSQ6ADsIwt4EDelV8L8'
+    cloud_name: 'dcyyo6tas',
+    api_key: '247213962127359',
+    api_secret: 'b-WZ-KVreSQ6ADsIwt4EDelV8L8'
 });
 
 const MAX_FILE_SIZE = 20 * 1024 * 1024; // 20MB
@@ -99,7 +99,7 @@ export async function POST(request: NextRequest) {
             uploadResult = await new Promise((resolve, reject) => {
                 cloudinary.uploader.upload(fileUri, {
                     resource_type: 'auto',
-                    folder: 'itspark_cvs',
+                    folder: 'arqam_cvs',
                     use_filename: true,
                     unique_filename: true,
                 }, (error, result) => {

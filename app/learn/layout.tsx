@@ -4,8 +4,8 @@ import { LanguageProvider } from '@/lib/LanguageContext';
 import { AuthProvider } from '@/lib/AuthContext';
 
 export const metadata: Metadata = {
-    title: 'IT-SPARK | Course Player',
-    description: 'Watch your course lectures on IT-SPARK',
+    title: 'Arqam Academy | Course Player',
+    description: 'Watch your course lectures on Arqam Academy',
 };
 
 // This layout deliberately removes the Navbar and Footer

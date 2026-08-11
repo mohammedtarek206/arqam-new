@@ -24,7 +24,7 @@ export default function InstructorMobileHeader({ children }: { children: React.R
                     </button>
                     <Link href="/" className="flex items-center gap-2">
                         <div className="relative w-8 h-8">
-                            <Image src="/logo.png" alt="Logo" fill className="object-contain" />
+                            <Image src="/logo.png" alt="Logo" fill className="object-contain" unoptimized={true} />
                         </div>
                         <span className="font-black text-sm uppercase tracking-tighter">Arqam</span>
                     </Link>

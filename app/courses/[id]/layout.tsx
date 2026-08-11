@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   const path = getCoursePath(course);
-  const title = `${course.title} — IT Spark Course`;
+  const title = `${course.title} — Arqam Academy Course`;
   const description =
     course.shortDescription ||
     `Learn ${course.title} with ${BRAND.name}. Professional tech education in Egypt.`;
@@ -36,8 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path,
     keywords: [
       course.title,
-      'IT Spark',
-      'IT-SPARK',
+      'Arqam Academy',
       course.category || 'Programming',
       'كورسات برمجة',
     ],
@@ -56,13 +55,13 @@ export default async function CourseLayout({ params, children }: Props) {
 
   const schemas = course
     ? [
-        courseJsonLd(course as Parameters<typeof courseJsonLd>[0]),
-        breadcrumbJsonLd([
-          { name: 'IT-SPARK', path: '/' },
-          { name: 'Courses', path: '/courses' },
-          { name: course.title, path: getCoursePath(course) },
-        ]),
-      ]
+      courseJsonLd(course as Parameters<typeof courseJsonLd>[0]),
+      breadcrumbJsonLd([
+        { name: 'Arqam Academy', path: '/' },
+        { name: 'Courses', path: '/courses' },
+        { name: course.title, path: getCoursePath(course) },
+      ]),
+    ]
     : undefined;
 
   return (

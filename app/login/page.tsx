@@ -57,16 +57,17 @@ function LoginForm() {
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                className="glass p-8 md:p-12 rounded-[2.5rem] w-full max-w-lg border border-white/10 shadow-2xl relative"
+                className="bg-[#081629]/80 backdrop-blur-xl p-8 md:p-12 rounded-[40px] w-full max-w-lg border border-[#295B8E]/50 shadow-2xl relative"
             >
                 <div className="text-center mb-10">
                     <div className="relative w-32 h-32 md:w-40 md:h-40 flex items-center justify-center mx-auto mb-6">
                         <Image
                             src="/logo.png"
-                            alt="IT-SPARK Logo"
+                            alt="Arqam Academy Logo"
                             fill
                             className="object-contain"
                             priority
+                            unoptimized={true}
                         />
                     </div>
                     <h1 className="text-3xl md:text-4xl font-black text-foreground mb-3 tracking-tighter uppercase">

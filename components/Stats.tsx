@@ -43,14 +43,14 @@ export default function Stats() {
                             className="relative group h-full"
                         >
                             <div className="absolute inset-0 bg-gradient-to-r opacity-0 group-hover:opacity-10 transition-opacity duration-500 rounded-3xl blur-xl -z-10" />
-                            <div className="glass h-full p-6 md:p-8 rounded-3xl border border-border flex flex-col items-center text-center hover:border-primary/30 transition-colors">
-                                <div className={`w-14 h-14 md:w-16 md:h-16 rounded-2xl bg-gradient-to-br ${stat.color} flex items-center justify-center mb-4 md:mb-6 shadow-lg`}>
+                            <div className="bg-[#102C4E]/50 backdrop-blur-md h-full p-6 md:p-8 rounded-[20px] border border-[#295B8E]/50 flex flex-col items-center text-center hover:border-primary/50 hover:bg-[#102C4E] transition-all shadow-lg hover:-translate-y-1">
+                                <div className={`w-14 h-14 md:w-16 md:h-16 rounded-2xl bg-gradient-to-br ${stat.color} flex items-center justify-center mb-4 md:mb-6 shadow-lg shadow-black/20`}>
                                     <stat.icon className="w-6 h-6 md:w-8 md:h-8 text-white" />
                                 </div>
-                                <h3 className="text-3xl sm:text-4xl md:text-5xl font-black mb-2 text-foreground">
+                                <h3 className="text-3xl sm:text-4xl md:text-5xl font-black mb-2 text-white">
                                     {stat.value}
                                 </h3>
-                                <p className="text-foreground/60 font-medium uppercase tracking-widest text-xs md:text-sm">
+                                <p className="text-muted font-medium uppercase tracking-widest text-xs md:text-sm">
                                     {stat.label}
                                 </p>
                             </div>

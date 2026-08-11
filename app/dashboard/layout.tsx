@@ -2,7 +2,7 @@ import DashboardMobileHeader from '@/components/student/DashboardMobileHeader';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: 'Student Dashboard | IT-SPARK',
+    title: 'Student Dashboard | Arqam Academy',
     description: 'Track your learning progress, courses, and certificates.',
 };
 

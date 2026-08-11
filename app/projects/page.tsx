@@ -38,9 +38,9 @@ export default function ProjectsPage() {
             Student <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">Projects</span>
           </h1>
           <p className="text-lg text-gray-400 max-w-2xl mx-auto font-medium leading-relaxed" dir={isRtl ? 'rtl' : 'ltr'}>
-            {isRtl 
+            {isRtl
               ? 'شاهد الإبداع الحقيقي لطلابنا. من تطبيقات الذكاء الاصطناعي إلى مواقع الويب المتكاملة.'
-              : 'Witness the extraordinary talent of our students. From AI models to full-scale applications, explore the best of IT-SPARK.'}
+              : 'Witness the extraordinary talent of our students. From AI models to full-scale applications, explore the best of Arqam Academy.'}
           </p>
         </motion.div>
 
@@ -78,7 +78,7 @@ export default function ProjectsPage() {
               {/* Project Details */}
               <div className="p-8 flex flex-col flex-1 gap-4" dir={isRtl ? 'rtl' : 'ltr'}>
                 <h3 className="text-xl font-black text-white group-hover:text-primary transition-colors line-clamp-1">{project.title}</h3>
-                
+
                 <p className="text-gray-400 text-sm leading-relaxed line-clamp-2">
                   {project.description}
                 </p>
@@ -100,7 +100,7 @@ export default function ProjectsPage() {
                 </div>
 
                 <div className="mt-auto pt-6 border-t border-white/5">
-                  <button 
+                  <button
                     onClick={() => setSelectedProject(project)}
                     className="w-full py-3 px-4 rounded-xl bg-primary/10 text-primary border border-primary/20 font-black text-xs uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-primary hover:text-white transition-all group-hover:shadow-[0_0_20px_rgba(0,106,90,0.3)]"
                   >
@@ -142,12 +142,12 @@ export default function ProjectsPage() {
               dir={isRtl ? 'rtl' : 'ltr'}
             >
               <div className="relative aspect-[21/9] w-full bg-black">
-                <img 
+                <img
                   src={selectedProject.imageUrl || 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1000'}
                   alt={selectedProject.title}
                   className="w-full h-full object-cover"
                 />
-                <button 
+                <button
                   onClick={() => setSelectedProject(null)}
                   className="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/50 backdrop-blur-md flex items-center justify-center text-white hover:bg-white hover:text-black transition-colors"
                 >
@@ -166,23 +166,23 @@ export default function ProjectsPage() {
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-6 py-6 border-y border-white/10">
                   <div>
                     <p className="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-1">Creator</p>
-                    <p className="font-bold text-white flex items-center gap-2"><FiUser className="text-primary"/> {selectedProject.studentName}</p>
+                    <p className="font-bold text-white flex items-center gap-2"><FiUser className="text-primary" /> {selectedProject.studentName}</p>
                   </div>
                   <div>
                     <p className="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-1">Date</p>
-                    <p className="font-bold text-white flex items-center gap-2"><FiCalendar className="text-accent"/> {selectedProject.executionDate ? new Date(selectedProject.executionDate).toLocaleDateString() : (selectedProject.createdAt ? new Date(selectedProject.createdAt).toLocaleDateString() : 'N/A')}</p>
+                    <p className="font-bold text-white flex items-center gap-2"><FiCalendar className="text-accent" /> {selectedProject.executionDate ? new Date(selectedProject.executionDate).toLocaleDateString() : (selectedProject.createdAt ? new Date(selectedProject.createdAt).toLocaleDateString() : 'N/A')}</p>
                   </div>
                   <div className="col-span-2">
                     <p className="text-[10px] font-black uppercase tracking-widest text-gray-500 mb-1">Technologies</p>
-                    <p className="font-bold text-white flex items-center gap-2"><FiCode className="text-cyber"/> {selectedProject.technologies?.length ? selectedProject.technologies.join(' • ') : 'Web Technologies'}</p>
+                    <p className="font-bold text-white flex items-center gap-2"><FiCode className="text-cyber" /> {selectedProject.technologies?.length ? selectedProject.technologies.join(' • ') : 'Web Technologies'}</p>
                   </div>
                 </div>
 
                 {selectedProject.demoUrl && (
                   <div className="pt-4">
-                    <a 
-                      href={selectedProject.demoUrl} 
-                      target="_blank" 
+                    <a
+                      href={selectedProject.demoUrl}
+                      target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-primary to-accent text-white font-black uppercase tracking-widest rounded-xl hover:opacity-90 transition-opacity shadow-lg shadow-primary/20"
                     >

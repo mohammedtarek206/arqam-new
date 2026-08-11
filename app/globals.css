@@ -1,28 +1,32 @@
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@300;400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #002d26;
-  --primary: #006a5a;
-  --primary-dark: #004d41;
-  --accent: #f9bb5f;
-  --surface: #f0f8f7;
-  --border: #e0eceb;
-  --card: #ffffff;
+  --background: #071A2F;
+  --foreground: #FFFFFF;
+  --muted: #BFD4E8;
+  --primary: #4E97D8;
+  --primary-dark: #3B6CB2;
+  --accent: #6FAF45;
+  --accent-light: #8BC34A;
+  --surface: #081629;
+  --card: #102C4E;
+  --border: #295B8E;
 }
 
 .dark {
-  --background: #022a24;
-  --foreground: #ffffff;
-  --primary: #006a5a;
-  --primary-dark: #004d41;
-  --accent: #f9bb5f;
-  --surface: #033c33;
-  --border: rgba(255, 255, 255, 0.1);
-  --card: rgba(255, 255, 255, 0.05);
+  --background: #071A2F;
+  --foreground: #FFFFFF;
+  --muted: #BFD4E8;
+  --primary: #4E97D8;
+  --primary-dark: #3B6CB2;
+  --accent: #6FAF45;
+  --accent-light: #8BC34A;
+  --surface: #081629;
+  --card: #102C4E;
+  --border: #295B8E;
 }
 
 * {
@@ -38,7 +42,7 @@ html {
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Inter', sans-serif;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 

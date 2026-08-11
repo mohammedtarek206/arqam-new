@@ -13,12 +13,10 @@ const config: Config = {
         primary: {
           DEFAULT: 'var(--primary)',
           dark: 'var(--primary-dark)',
-          light: '#3385ff',
         },
         accent: {
           DEFAULT: 'var(--accent)',
-          dark: '#00cc6e',
-          light: '#33ffaa',
+          light: 'var(--accent-light)',
         },
         dark: {
           DEFAULT: 'var(--background)',
@@ -27,10 +25,11 @@ const config: Config = {
         surface: 'var(--surface)',
         card: 'var(--card)',
         border: 'var(--border)',
+        muted: 'var(--muted)',
       },
       fontFamily: {
         arabic: ['Cairo', 'sans-serif'],
-        english: ['Poppins', 'Inter', 'sans-serif'],
+        english: ['Inter', 'sans-serif'],
       },
     },
   },

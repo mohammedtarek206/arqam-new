@@ -43,12 +43,12 @@ const FeaturedCourses = () => {
 
     if (loading) {
         return (
-            <section className="py-24 bg-slate-50 dark:bg-slate-950/50">
+            <section className="py-24 bg-[#081629]">
                 <div className="container mx-auto px-4">
-                    <div className="h-8 w-72 bg-slate-200 dark:bg-slate-800 rounded-xl animate-pulse mb-10" />
+                    <div className="h-8 w-72 bg-[#102C4E] rounded-xl animate-pulse mb-10" />
                     <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
                         {Array.from({ length: 8 }).map((_, i) => (
-                            <div key={i} className="aspect-square rounded-2xl bg-slate-200 dark:bg-slate-800 animate-pulse" />
+                            <div key={i} className="aspect-[4/3] rounded-[20px] bg-[#102C4E] animate-pulse" />
                         ))}
                     </div>
                 </div>
@@ -61,7 +61,7 @@ const FeaturedCourses = () => {
     const displayItems = tab === 'online' ? onlineCourses : offlineCourses;
 
     return (
-        <section className="py-24 bg-slate-50 dark:bg-slate-950/50 relative overflow-hidden">
+        <section className="py-24 bg-[#081629] relative overflow-hidden border-t border-[#295B8E]/20">
             {/* Background Decoration */}
             <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-96 h-96 bg-primary/5 rounded-full blur-3xl opacity-50"></div>
             <div className="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-96 h-96 bg-primary/10 rounded-full blur-3xl opacity-30"></div>
@@ -85,7 +85,7 @@ const FeaturedCourses = () => {
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white mb-2 leading-tight"
+                            className="text-4xl md:text-5xl font-extrabold text-white mb-2 leading-tight"
                         >
                             {isRtl ? 'أحدث الكورسات التدريبية' : 'Featured Courses'}
                         </motion.h2>
@@ -95,7 +95,7 @@ const FeaturedCourses = () => {
                         <motion.button
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
-                            className="bg-white dark:bg-slate-900 text-slate-900 dark:text-white border-2 border-slate-200 dark:border-slate-800 px-8 py-3.5 rounded-full font-bold flex items-center gap-2 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all shadow-sm group whitespace-nowrap"
+                            className="bg-transparent text-primary border-2 border-primary px-8 py-3.5 rounded-full font-bold flex items-center gap-2 hover:bg-primary/10 transition-all shadow-sm group whitespace-nowrap"
                         >
                             {isRtl ? 'تصفح كل الكورسات' : 'Browse All Courses'}
                             <div className="transition-transform group-hover:translate-x-1 duration-300">
@@ -106,22 +106,22 @@ const FeaturedCourses = () => {
                 </div>
 
                 {/* Tabs */}
-                <div className="flex gap-3 mb-8">
+                <div className="flex gap-4 mb-10 overflow-x-auto pb-2 scrollbar-none snap-x">
                     <button
                         onClick={() => setTab('online')}
-                        className={`px-5 py-2 rounded-full font-bold text-sm transition-all ${tab === 'online'
-                            ? 'bg-primary text-white shadow-lg shadow-primary/20'
-                            : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700 hover:border-primary/40'
-                        }`}
+                        className={`px-8 py-2.5 rounded-2xl font-bold text-sm transition-all whitespace-nowrap shrink-0 snap-start ${tab === 'online'
+                            ? 'bg-gradient-to-r from-primary-dark to-primary text-white shadow-lg shadow-primary/20'
+                            : 'bg-[#102C4E] text-muted hover:text-white border border-[#295B8E]/50 hover:border-primary/50'
+                            }`}
                     >
                         {isRtl ? 'أونلاين' : 'Online'}{onlineCourses.length > 0 ? ` (${onlineCourses.length})` : ''}
                     </button>
                     <button
                         onClick={() => setTab('offline')}
-                        className={`px-5 py-2 rounded-full font-bold text-sm transition-all ${tab === 'offline'
-                            ? 'bg-primary text-white shadow-lg shadow-primary/20'
-                            : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700 hover:border-primary/40'
-                        }`}
+                        className={`px-8 py-2.5 rounded-2xl font-bold text-sm transition-all whitespace-nowrap shrink-0 snap-start ${tab === 'offline'
+                            ? 'bg-gradient-to-r from-primary-dark to-primary text-white shadow-lg shadow-primary/20'
+                            : 'bg-[#102C4E] text-muted hover:text-white border border-[#295B8E]/50 hover:border-primary/50'
+                            }`}
                     >
                         {isRtl ? 'حضوري' : 'Offline'}{offlineCourses.length > 0 ? ` (${offlineCourses.length})` : ''}
                     </button>
@@ -139,8 +139,8 @@ const FeaturedCourses = () => {
                             ))
                             : offlineCourses.map((training) => (
                                 <Link key={training._id} href={`/training-courses/${training._id}`}>
-                                    <div className="group flex flex-col h-full bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-primary/30 transition-all duration-300 cursor-pointer">
-                                        <div className="relative aspect-square w-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center overflow-hidden border-b border-slate-50 dark:border-slate-800 p-2">
+                                    <div className="group flex flex-col h-full bg-[#102C4E] rounded-[20px] overflow-hidden border border-transparent shadow-lg hover:shadow-xl hover:border-primary/30 transition-all duration-300 cursor-pointer">
+                                        <div className="relative aspect-[4/3] w-full bg-surface flex items-center justify-center overflow-hidden border-b border-[#295B8E]/20 group-hover:scale-105 transition-transform duration-300 p-2">
                                             <CourseCardMedia
                                                 thumbnail={training.thumbnail}
                                                 title={training.title}
@@ -150,20 +150,23 @@ const FeaturedCourses = () => {
                                             />
                                         </div>
                                         <div className="p-3 flex flex-col flex-grow gap-2">
-                                            <span className="text-[9px] font-bold text-primary uppercase tracking-widest bg-primary/5 px-2 py-0.5 rounded-md w-fit">
+                                            <span className="text-[9px] font-bold text-primary uppercase tracking-widest bg-primary/10 px-2 py-0.5 rounded-md w-fit">
                                                 {isRtl ? 'حضوري / أوفلاين' : 'Offline'}
                                             </span>
-                                            <h3 className="text-xs md:text-sm font-medium text-slate-800 dark:text-slate-100 line-clamp-2 leading-tight group-hover:text-primary transition-colors">
+                                            <h3 className="text-xs md:text-sm font-bold text-white line-clamp-2 leading-tight group-hover:text-primary transition-colors">
                                                 {training.title}
                                             </h3>
                                             {training.shortDescription && (
-                                                <p className="text-[10px] text-slate-400 dark:text-slate-500 line-clamp-2 leading-relaxed">
+                                                <p className="text-[10px] text-muted line-clamp-2 leading-relaxed">
                                                     {training.shortDescription}
                                                 </p>
                                             )}
-                                            <div className="mt-auto pt-2 border-t border-slate-50 dark:border-slate-800">
-                                                <span className="font-bold text-sm text-slate-900 dark:text-white">
+                                            <div className="mt-auto pt-4 border-t border-[#295B8E]/30 flex items-center justify-between">
+                                                <span className="font-extrabold text-sm md:text-base text-white">
                                                     {training.isFree ? (isRtl ? 'مجاني' : 'Free') : `${training.price ?? 0} EGP`}
+                                                </span>
+                                                <span className="text-primary group-hover:translate-x-1 group-hover:scale-110 transition-transform">
+                                                    {isRtl ? <FaArrowLeft size={12} /> : <FaArrowRight size={12} />}
                                                 </span>
                                             </div>
                                         </div>

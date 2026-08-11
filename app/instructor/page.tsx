@@ -26,7 +26,7 @@ export default function InstructorOverview() {
                         Account Pending Approval
                     </h1>
                     <p className="text-foreground/40 font-bold text-sm leading-relaxed">
-                        Welcome to IT-SPARK! Your instructor application is currently under review by our administration team. You will be notified via email once your account is activated.
+                        Welcome to Arqam Academy! Your instructor application is currently under review by our administration team. You will be notified via email once your account is activated.
                     </p>
                 </div>
                 <div className="flex gap-4 p-4 bg-surface border border-border rounded-3xl items-center text-left max-w-sm">
@@ -49,7 +49,7 @@ export default function InstructorOverview() {
     ];
 
     const notifications = [
-        { id: 1, text: 'Welcome to IT-SPARK! Start by creating your first course.', time: 'Just now' },
+        { id: 1, text: 'Welcome to Arqam Academy! Start by creating your first course.', time: 'Just now' },
     ];
 
     return (

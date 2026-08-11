@@ -3,7 +3,7 @@ import { createPageMetadata } from '@/lib/seo/metadata';
 import { BRAND } from '@/lib/seo/config';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'About IT-SPARK Academy',
+  title: 'About Arqam Academy',
   description: `Learn about ${BRAND.name} — ${BRAND.taglineAr}`,
   path: '/about',
 });

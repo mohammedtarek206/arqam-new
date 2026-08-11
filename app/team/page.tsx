@@ -32,7 +32,7 @@ export default function TeamPage() {
             THE <span className="text-primary">TEAM</span>
           </h1>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto font-medium leading-relaxed">
-            Meet the innovators and educators driving the future of digital skills at <span className="text-white">IT-SPARK</span>.
+            Meet the innovators and educators driving the future of digital skills at <span className="text-white">Arqam Academy</span>.
           </p>
         </motion.div>
 

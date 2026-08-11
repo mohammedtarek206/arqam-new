@@ -81,7 +81,7 @@ export default function StudentCertificatesPage() {
                         <div className="p-6 pb-0">
                             <div className="w-full aspect-[4/3] rounded-[1.5rem] overflow-hidden relative border border-border shadow-2xl bg-white flex flex-col items-center justify-center text-center p-4">
                                 <div className="absolute inset-x-0 top-0 h-4 bg-primary" />
-                                <h4 className="text-xs font-black text-slate-400 uppercase tracking-[0.2em] mb-4">IT-SPARK</h4>
+                                <h4 className="text-xs font-black text-slate-400 uppercase tracking-[0.2em] mb-4">Arqam Academy</h4>
                                 <h2 className="text-xl md:text-2xl font-black text-black leading-tight mb-2 italic">Certificate of Completion</h2>
                                 <p className="text-xs text-gray-500 font-bold mb-4">This certifies that you have successfully completed</p>
                                 <h3 className="text-lg font-black text-primary leading-tight mb-6">{cert.title.replace('Certificate of Completion: ', '')}</h3>

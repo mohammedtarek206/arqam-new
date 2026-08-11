@@ -3,7 +3,7 @@
 import { useState, FormEvent } from 'react';
 import { motion } from 'framer-motion';
 import { FiMail, FiPhone, FiMapPin, FiSend, FiFacebook, FiYoutube, FiInstagram } from 'react-icons/fi';
-
+import { FaWhatsapp, FaTiktok } from 'react-icons/fa';
 export default function ContactPage() {
   const [formData, setFormData] = useState({
     name: '',
@@ -62,17 +62,17 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-foreground font-semibold mb-1">Email</h3>
-                  <p className="text-foreground/60">itspark2018@gmail.com</p>
+                  <p className="text-foreground/60">contact@arqamacademy.com</p>
                 </div>
               </div>
 
               <div className="flex items-start">
                 <div className="w-12 h-12 bg-gradient-to-br from-accent to-cyber rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
-                  <FiPhone className="w-6 h-6 text-white" />
+                  <FaWhatsapp className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="text-foreground font-semibold mb-1">Phone</h3>
-                  <p className="text-foreground/60" dir="ltr">01010710656</p>
+                  <h3 className="text-foreground font-semibold mb-1">WhatsApp</h3>
+                  <p className="text-foreground/60" dir="ltr">+20 10 08465861</p>
                 </div>
               </div>
 
@@ -82,20 +82,22 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-foreground font-semibold mb-1">Address</h3>
-                  <p className="text-foreground/60" dir="rtl">أسيوط/ شارع المكتبات أعلي صيدلية منال الريفي أبراج الزراعيين - برج أ الدور الثاني علوي</p>
+                  <a href="https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.bing.com%2Fmaps%2Fdefault.aspx%3Fv%3D2%26pc%3DFACEBK%26mid%3D8100%26where1%3D%25D8%25A8%25D9%2586%25D9%258A%2520%25D8%25B3%25D9%2588%25D9%258A%25D9%2581%2520-%2520%25D8%25A7%25D8%25B1%25D8%25B6%2520%25D8%25A7%25D9%2584%25D8%25AD%25D8%25B1%25D9%258A%25D9%2587%2520%25D8%25AE%25D9%2584%25D9%2581%2520%25D8%25B3%25D9%2588%25D8%25B1%2520%25D8%25A7%25D9%2584%25D8%25AC%25D8%25A7%25D9%2585%25D8%25B9%25D9%2587%2520%25D8%25A8%25D8%25AC%25D9%2588%25D8%25A7%25D8%25B1%2520%25D9%2585%25D8%25B3%25D8%25AA%25D8%25B4%25D9%2581%25D9%258A%2520%25D8%25AF%25D8%25A7%25D8%25B1%2520%25D8%25A7%25D9%2584%25D8%25B9%25D9%258A%25D9%2588%25D9%2586%252C%2520Beni%2520Suef%252C%2520Egypt%252C%252062621%26FORM%3DFBKPL1%26mkt%3Den-US%26fbclid%3DIwcGRvZgFleHRuA2FlbQIxMABicmlkETFpbkh6T3gyaVB1SEZEUjZGc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHgBdrcwGo-iAymEp_SnP0JCsJaUHMXcR567WJb_FnC723k7nt_uyuzcAO8_I_aem_9j2mH4Y7HEfXZcM33o3kdA&h=AUAm_lZOgglAHR3uhzYpWJUc7SiShQO5WlsjhM3w4k_qMmcQR0h9b-7prkNtBLkZB1e4N-qUW_VDTAUNqUOP2-jWmgbiYZOgaejvmqxMq6H7urtc4SLQDkGclCCno6ifjvDa" target="_blank" rel="noopener noreferrer" className="text-foreground/60 hover:text-primary transition-colors block mt-1" dir="rtl">
+                    بني سويف - ارض الحريه خلف سور الجامعه بجوار مستشفي دار العيون
+                  </a>
                 </div>
               </div>
             </div>
 
             <div className="flex items-center gap-4 mt-8 pt-8 border-t border-border/50">
-              <a href="https://www.facebook.com/itsparkk" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-surface rounded-xl flex items-center justify-center text-foreground/60 hover:text-[#1877F2] hover:bg-[#1877F2]/10 transition-all hover:scale-110 shadow-sm border border-border/50">
+              <a href={process.env.NEXT_PUBLIC_FACEBOOK_URL || 'https://facebook.com'} target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-surface rounded-xl flex items-center justify-center text-foreground/60 hover:text-[#1877F2] hover:bg-[#1877F2]/10 transition-all hover:scale-110 shadow-sm border border-border/50">
                 <FiFacebook className="w-5 h-5" />
               </a>
-              <a href="http://www.youtube.com/@itspark2129" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-surface rounded-xl flex items-center justify-center text-foreground/60 hover:text-[#FF0000] hover:bg-[#FF0000]/10 transition-all hover:scale-110 shadow-sm border border-border/50">
-                <FiYoutube className="w-5 h-5" />
-              </a>
-              <a href="https://www.instagram.com/itspark.training" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-surface rounded-xl flex items-center justify-center text-foreground/60 hover:text-[#E4405F] hover:bg-[#E4405F]/10 transition-all hover:scale-110 shadow-sm border border-border/50">
+              <a href={process.env.NEXT_PUBLIC_INSTAGRAM_URL || 'https://instagram.com'} target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-surface rounded-xl flex items-center justify-center text-foreground/60 hover:text-[#E4405F] hover:bg-[#E4405F]/10 transition-all hover:scale-110 shadow-sm border border-border/50">
                 <FiInstagram className="w-5 h-5" />
+              </a>
+              <a href={process.env.NEXT_PUBLIC_TIKTOK_URL || 'https://tiktok.com'} target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-surface rounded-xl flex items-center justify-center text-foreground/60 hover:text-[#000000] hover:bg-[#000000]/10 transition-all hover:scale-110 shadow-sm border border-border/50">
+                <FaTiktok className="w-5 h-5" />
               </a>
             </div>
           </motion.div>

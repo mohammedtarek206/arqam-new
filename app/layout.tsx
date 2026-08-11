@@ -13,12 +13,14 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const cairo = Cairo({ subsets: ['arabic'], variable: '--font-cairo' });
 
 export const metadata: Metadata = {
-  title: 'IT-SPARK | THERE IS MUCH MORE TO LEARN',
-  description: 'IT-SPARK تقدم أفضل الكورسات والتدريبات الاحترافية في البرمجة، الذكاء الاصطناعي، الأمن السيبراني، تحليل البيانات، الشبكات، الجرافيك، وتطوير التطبيقات.',
+  title: 'Arqam Academy | Professional Training & Courses',
+  description:
+    'Arqam Academy — أكاديمية متخصصة للتدريب الاحترافي في البرمجة، الذكاء الاصطناعي، الأمن السيبراني، الأعمال، اللغات، التسويق الرقمي، الجرافيك، والتدريب المهني.',
   keywords: [
-    'IT-SPARK',
-    'IT SPARK Academy',
-    'THERE IS MUCH MORE TO LEARN',
+    'Arqam Academy',
+    'أرقام أكاديمي',
+    'Arqam Academy Courses',
+    'Professional Academy',
     'كورسات برمجة',
     'Cyber Security',
     'AI Courses',
@@ -27,31 +29,36 @@ export const metadata: Metadata = {
     'تحليل البيانات',
     'Full Stack',
     'تعلم البرمجة',
-    'كورسات تكنولوجيا'
+    'كورسات تكنولوجيا',
   ],
-  authors: [{ name: 'IT-SPARK' }],
-  creator: 'IT-SPARK',
-  publisher: 'IT-SPARK',
+  authors: [{ name: 'Arqam Academy' }],
+  creator: 'Arqam Academy',
+  publisher: 'Arqam Academy',
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://it-spark.com'),
+  metadataBase: new URL('https://arqamacademy.com'),
   alternates: {
     canonical: '/',
   },
+  icons: {
+    icon: '/logo.png',
+    apple: '/logo.png',
+  },
   openGraph: {
-    title: 'IT-SPARK | THERE IS MUCH MORE TO LEARN',
-    description: 'Professional Technology Courses & Training Platform.',
-    url: 'https://it-spark.com',
-    siteName: 'IT-SPARK',
+    title: 'Arqam Academy | Professional Training & Courses',
+    description:
+      'Professional Academy for Programming, Cybersecurity, Artificial Intelligence, Business, Languages, Digital Marketing & Graphic Design.',
+    url: 'https://arqamacademy.com',
+    siteName: 'Arqam Academy',
     images: [
       {
         url: '/logo.png',
         width: 800,
         height: 600,
-        alt: 'IT-SPARK Logo',
+        alt: 'Arqam Academy Logo',
       },
     ],
     locale: 'en_US',
@@ -59,8 +66,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'IT-SPARK | THERE IS MUCH MORE TO LEARN',
-    description: 'Professional Technology Academy & Courses Platform.',
+    title: 'Arqam Academy | Professional Training & Courses',
+    description: 'Professional Academy for Programming, Cybersecurity & AI.',
     images: ['/logo.png'],
   },
   robots: {
@@ -82,17 +89,18 @@ export const metadata: Metadata = {
 const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'EducationalOrganization',
-  name: 'IT-SPARK',
-  slogan: 'THERE IS MUCH MORE TO LEARN',
-  description: 'Professional Technology Learning Platform',
-  url: 'https://it-spark.com',
-  logo: 'https://it-spark.com/logo.png',
+  name: 'Arqam Academy',
+  slogan: 'Professional Academy for Programming, Cybersecurity & AI',
+  description:
+    'Professional Academy for Programming, Cybersecurity, Artificial Intelligence, Business, Languages, Digital Marketing, Graphic Design & Professional Training.',
+  url: 'https://arqamacademy.com',
+  logo: 'https://arqamacademy.com/logo.png',
   contactPoint: {
     '@type': 'ContactPoint',
-    telephone: '01010710656',
+    telephone: '+201010710656',
     contactType: 'customer service',
-    email: 'itspark2018@gmail.com'
-  }
+    email: 'contact@arqamacademy.com',
+  },
 };
 
 export default function RootLayout({

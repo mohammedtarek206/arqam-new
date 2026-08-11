@@ -61,8 +61,8 @@ const CourseCard: React.FC<CourseCardProps> = ({ course }) => {
                     ? 'تمت إضافة الكورس إلى السلة'
                     : 'Course added to cart'
                 : isRtl
-                  ? 'تمت إزالة الكورس من السلة'
-                  : 'Removed from cart',
+                    ? 'تمت إزالة الكورس من السلة'
+                    : 'Removed from cart',
             nowInCart ? 'success' : 'info'
         );
     };
@@ -94,7 +94,7 @@ const CourseCard: React.FC<CourseCardProps> = ({ course }) => {
             whileHover={{ y: -6, scale: 1.02 }}
             transition={{ type: 'spring', stiffness: 300, damping: 20 }}
             onClick={handleCardClick}
-            className="group relative bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-[0_8px_30px_rgb(0,0,0,0.06)] hover:border-primary/20 dark:hover:border-primary/20 transition-all flex flex-col h-full cursor-pointer select-none"
+            className="group relative bg-[#102C4E] rounded-[20px] overflow-hidden border border-transparent shadow-lg hover:shadow-xl hover:border-primary/30 transition-all duration-300 flex flex-col h-full cursor-pointer select-none"
         >
             {/* Top Badges and Actions */}
             <div className="absolute top-2 left-2 right-2 flex justify-between items-center z-10 pointer-events-none">
@@ -114,13 +114,13 @@ const CourseCard: React.FC<CourseCardProps> = ({ course }) => {
             </div>
 
             {/* Product Image Container */}
-            <div className="relative aspect-square w-full bg-white flex items-center justify-center p-3 shrink-0 border-b border-slate-50 dark:border-slate-850">
+            <div className="relative aspect-[4/3] w-full bg-surface flex items-center justify-center p-3 shrink-0 border-b border-[#295B8E]/20 group-hover:scale-105 transition-transform duration-300">
                 <CourseCardMedia
                     thumbnail={course.thumbnail}
                     videoUrl={course.previewVideoUrl}
                     title={course.title}
                     objectFit="contain"
-                    bgColor="bg-white"
+                    bgColor="bg-surface"
                     className="w-full h-full"
                 />
             </div>
@@ -132,40 +132,40 @@ const CourseCard: React.FC<CourseCardProps> = ({ course }) => {
                     <span className="text-[9px] font-bold text-primary dark:text-primary/90 uppercase tracking-widest bg-primary/5 dark:bg-primary/10 px-2 py-0.5 rounded-md">
                         {isRtl ? 'جهاز معتمد' : 'Certified'}
                     </span>
-                    
+
                     {/* Stars Rating */}
                     {displayRating && (
                         <div className="flex items-center gap-0.5">
                             <FaStar className="text-amber-400" size={10} />
-                            <span className="text-[10px] font-bold text-slate-700 dark:text-slate-300">{displayRating.toFixed(1)}</span>
+                            <span className="text-[10px] font-bold text-muted">{displayRating.toFixed(1)}</span>
                         </div>
                     )}
                 </div>
 
                 {/* Product Title */}
                 <div>
-                    <h3 className="text-xs md:text-sm font-medium text-slate-800 dark:text-slate-100 line-clamp-2 leading-tight group-hover:text-primary transition-colors duration-200" title={course.title}>
+                    <h3 className="text-xs md:text-sm font-bold text-white line-clamp-2 leading-tight group-hover:text-primary transition-colors duration-200" title={course.title}>
                         {course.title}
                     </h3>
 
                     {/* Short Description */}
-                    <p className="text-[10px] text-slate-400 dark:text-slate-500 line-clamp-2 leading-relaxed mt-1">
+                    <p className="text-[10px] text-muted line-clamp-2 leading-relaxed mt-1">
                         {course.shortDescription || course.description}
                     </p>
                 </div>
 
                 {/* Price and Action Button */}
-                <div className="mt-auto pt-2 border-t border-slate-50 dark:border-slate-800/80 flex flex-col gap-2">
+                <div className="mt-auto pt-4 border-t border-[#295B8E]/30 flex flex-col gap-3">
                     <div className="flex items-end justify-between gap-1 flex-wrap min-h-[2.2rem]">
                         <div className="flex flex-col">
                             {/* Current Price */}
-                            <span className="font-bold text-sm md:text-base text-slate-900 dark:text-white leading-none">
+                            <span className="font-extrabold text-sm md:text-base text-white leading-none">
                                 {isFree ? (isRtl ? 'مجاني' : 'Free') : formatPrice(currentPrice)}
                             </span>
-                            
+
                             {/* Old Price */}
                             {hasDiscount && oldPrice > currentPrice && (
-                                <span className="text-[10px] text-slate-400 dark:text-slate-500 line-through mt-0.5">
+                                <span className="text-[10px] text-muted/70 line-through mt-1">
                                     {formatPrice(oldPrice)}
                                 </span>
                             )}
@@ -173,7 +173,7 @@ const CourseCard: React.FC<CourseCardProps> = ({ course }) => {
 
                         {/* Discount Percent (Small label next to price if wanted) */}
                         {hasDiscount && discountPercent > 0 && (
-                            <span className="text-[9px] font-extrabold text-red-500 bg-red-50 dark:bg-red-950/20 px-1.5 py-0.5 rounded">
+                            <span className="text-[9px] font-extrabold text-white bg-accent px-1.5 py-0.5 rounded">
                                 {isRtl ? `وفر ${Math.round(oldPrice - currentPrice)} ج.م` : `Save ${formatPrice(oldPrice - currentPrice)}`}
                             </span>
                         )}
@@ -183,11 +183,10 @@ const CourseCard: React.FC<CourseCardProps> = ({ course }) => {
                     <button
                         type="button"
                         onClick={handleToggleCart}
-                        className={`w-full py-1.5 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 transition-all duration-300 relative z-20 ${
-                            inCart 
-                                ? 'bg-emerald-50 text-emerald-600 dark:bg-emerald-950/20 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800' 
-                                : 'bg-gradient-to-r from-primary to-primary/95 text-white shadow-sm hover:shadow hover:from-primary/90 hover:to-primary hover:scale-[1.01] active:scale-[0.98]'
-                        }`}
+                        className={`w-full py-2.5 rounded-2xl font-bold text-xs flex items-center justify-center gap-1.5 transition-all duration-300 relative z-20 ${inCart
+                                ? 'bg-primary/20 text-white border border-primary/50'
+                                : 'bg-gradient-to-r from-primary-dark to-primary text-white shadow-md hover:shadow-lg hover:from-primary hover:to-accent hover:-translate-y-0.5'
+                            }`}
                     >
                         {inCart ? (
                             <>

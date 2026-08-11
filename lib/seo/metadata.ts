@@ -23,7 +23,7 @@ export function createPageMetadata(input: PageMetaInput): Metadata {
   const canonical = absoluteUrl(path);
   const ogImage = input.ogImage || OG_IMAGE;
   const keywords = input.keywords ?? DEFAULT_KEYWORDS;
-  const fullTitle = input.title.includes('IT-SPARK') ? input.title : `${input.title} | IT-SPARK`;
+  const fullTitle = input.title.includes('Arqam Academy') ? input.title : `${input.title} | Arqam Academy`;
 
   return {
     title: fullTitle,
@@ -56,22 +56,22 @@ export function createPageMetadata(input: PageMetaInput): Metadata {
       title: fullTitle,
       description: input.description,
       images: [ogImage.startsWith('http') ? ogImage : absoluteUrl(ogImage)],
-      site: '@itspark',
-      creator: '@itspark',
+      site: '@arqamacademy',
+      creator: '@arqamacademy',
     },
     robots: input.noIndex
       ? { index: false, follow: false }
       : {
+        index: true,
+        follow: true,
+        googleBot: {
           index: true,
           follow: true,
-          googleBot: {
-            index: true,
-            follow: true,
-            'max-video-preview': -1,
-            'max-image-preview': 'large',
-            'max-snippet': -1,
-          },
+          'max-video-preview': -1,
+          'max-image-preview': 'large',
+          'max-snippet': -1,
         },
+      },
     category: 'education',
     applicationName: BRAND.name,
     icons: {
@@ -83,9 +83,9 @@ export function createPageMetadata(input: PageMetaInput): Metadata {
 
 export const rootMetadata: Metadata = {
   ...createPageMetadata({
-    title: 'IT-SPARK | Learn Programming, AI, Cyber Security & Tech Courses',
+    title: 'Arqam Academy | Learn Programming, AI, Cyber Security & Tech Courses',
     description:
-      'IT-SPARK منصة تعليمية احترافية لتعلم البرمجة، الذكاء الاصطناعي، تحليل البيانات، الأمن السيبراني، الشبكات، التصميم، والتسويق الرقمي.',
+      'Arqam Academy | أكاديمية متخصصة للتدريب الاحترافي في البرمجة، الأمن السيبراني، الذكاء الاصطناعي، الأعمال، اللغات، التسويق الرقمي، الجرافيك، والتدريب المهني.',
     path: '/',
     keywords: DEFAULT_KEYWORDS,
   }),
